@@ -10,7 +10,7 @@
 # <b><h3 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" alt="Waving hand animation" width="45px">, I'm Mahmoud Ahmed Farouk</h3></b>
 
 <p align="center">
-  <b>AI Engineer</b> building end-to-end Python AI systems for <b>Agentic RAG, LLM Post-Training (QLoRA &amp; GRPO), Hybrid Search, and Computer Vision</b> — from model training and reproducible evaluation to low-latency local inference with <b>FastAPI</b>.
+  <b>AI Engineer</b> building end-to-end Python AI systems for <b>Agentic RAG, LLM Post-Training and Computer Vision</b> — from model training and reproducible evaluation to low-latency local inference with <b>FastAPI</b>.
 </p>
 
 <img src="assets/borderseperator.gif" alt="Animated rainbow section divider" width="100%">
